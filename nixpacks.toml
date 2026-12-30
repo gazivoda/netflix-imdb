@@ -1,0 +1,4 @@
+[phases.setup]
+# Upgrade glibc in the image: the Nixpacks base image ships an old Ubuntu
+# libc6 with CVE-2026-0861 (CVSS 8.4). "..." keeps the Nixpacks defaults.
+aptPkgs = ["...", "libc6", "libc-bin"]
